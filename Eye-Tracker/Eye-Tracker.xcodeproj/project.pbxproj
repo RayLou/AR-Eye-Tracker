@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		7D7B6C6C2F475B0C003D7CBB /* DeviceLUT.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D7B6C6B2F475B0B003D7CBB /* DeviceLUT.swift */; };
 		A047818E2A4ADAEF00E6F91D /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A047818D2A4ADAEF00E6F91D /* AppDelegate.swift */; };
 		A04781902A4ADAEF00E6F91D /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A047818F2A4ADAEF00E6F91D /* ContentView.swift */; };
 		A04781942A4ADAF000E6F91D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A04781932A4ADAF000E6F91D /* Assets.xcassets */; };
@@ -16,6 +17,7 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		7D7B6C6B2F475B0B003D7CBB /* DeviceLUT.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceLUT.swift; sourceTree = "<group>"; };
 		A047818A2A4ADAEF00E6F91D /* Eye-Tracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Eye-Tracker.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		A047818D2A4ADAEF00E6F91D /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		A047818F2A4ADAEF00E6F91D /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
@@ -39,6 +41,7 @@
 		A04781812A4ADAEF00E6F91D = {
 			isa = PBXGroup;
 			children = (
+				7D7B6C6B2F475B0B003D7CBB /* DeviceLUT.swift */,
 				A047818C2A4ADAEF00E6F91D /* Eye-Tracker */,
 				A047818B2A4ADAEF00E6F91D /* Products */,
 			);
@@ -147,6 +150,7 @@
 				A04781902A4ADAEF00E6F91D /* ContentView.swift in Sources */,
 				A047818E2A4ADAEF00E6F91D /* AppDelegate.swift in Sources */,
 				A04781A02A4ADC1E00E6F91D /* Helper.swift in Sources */,
+				7D7B6C6C2F475B0C003D7CBB /* DeviceLUT.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -275,7 +279,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"Eye-Tracker/Preview Content\"";
-				DEVELOPMENT_TEAM = QS49243NCG;
+				DEVELOPMENT_TEAM = 73S8MUZQH6;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_NSCameraUsageDescription = "";
@@ -306,7 +310,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"Eye-Tracker/Preview Content\"";
-				DEVELOPMENT_TEAM = QS49243NCG;
+				DEVELOPMENT_TEAM = 73S8MUZQH6;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_NSCameraUsageDescription = "";
